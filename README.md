@@ -30,6 +30,7 @@ Adding more sites to this list is free of restrictions, so feel free to make a p
 - [IFINDIT (Dead)](https://web.archive.org/web/20141217141206/http://ifindit.com/) Archived 1995-era search guide and web directory whose homepage asks visitors to set their screen resolution to 800x600
 - [ENTERWeb (Dead)](https://web.archive.org/web/20121125095510/http://www.enterweb.org/) Archived "Knowledge Portal for Small Business" and curated directory of entrepreneurship, finance, trade, and management resources, largely unchanged since 1996; the domain now hosts an unrelated casino site
 - [CuisineNet Digest (Dead)](https://web.archive.org/web/20121118142528/http://www.cuisinenet.com/digest/) Archived online culinary digest that covered food and dining since 1997; the original digest is gone and the domain now redirects to modern food articles
+- [Synth Zone (Dead)](https://web.archive.org/web/20200109110140/http://synthzone.com:80/) Archived classic FrontPage-era synthesizer and MIDI resource site; the current domain is no longer accessible
 
 ### Personal Websites and Blogs
 - [Ryan's World](http://boglin.iwarp.com/) Ryan Peden/Boglin's personal site that's been online and hosted in the same place since 1998
@@ -44,6 +45,8 @@ Adding more sites to this list is free of restrictions, so feel free to make a p
 - [matt's pictures](https://matt.pictures/) A personal photography blog chronicling Matt's travel experiences through compelling images and narratives
 - [Derek Sivers](https://sive.rs/) A personal blog by Derek Sivers offering insights on entrepreneurship, creativity, and life lessons
 - [iamcal.com](https://www.iamcal.com/) Personal website showcasing Cal Henderson's projects and writings
+- [666isMONEY.com](https://666ismoney.com/) A long-running static personal and essay site created in 2003 and frozen in 2021, featuring writings on money, Marxism, and the Apocalypse
+- [Words and Images of Joan Lansberry](http://www.joanannlansberry.com/) Personal site for poet, writer, and artist Joan Lansberry, featuring her artwork, journals, photos, poetry, and other writings
 
 ### Archival and Historical Resources
 - [Heaven's Gate](https://www.heavensgate.com/) Legacy site for the Heaven's Gate group
@@ -63,6 +66,8 @@ Adding more sites to this list is free of restrictions, so feel free to make a p
 - [Geocities Restorativland](https://geocities.restorativland.org/) A digital archive preserving the creativity of early GeoCities websites
 - [CNN O.J. Simpson Trial Hub](https://edition.cnn.com/US/OJ/) CNN's still-online archive of its O.J. Simpson trial coverage, with backlinks through the key stories, evidence, timeline, and players
 - [CNN's 1996 Year in Review](https://edition.cnn.com/EVENTS/1996/year.in.review/) A frames-based CNN special still preserved on its servers, looking back at 1996's top stories, from the Atlanta Olympics and TWA Flight 800 to the U.S. presidential election
+- [Flags of the World](https://www.fotw.info/flags/index.html) A collaborative vexillology reference created in 1994 and still updated, cataloguing flags and flag-related information from around the world
+- [Old Roads of Scotland](https://oldroadsofscotland.com/roman_roads.htm) Long-running history site documenting Scotland's roads and tracks, including Roman roads, military surveys, county roads, and historical resources
 
 ### Technical and Development Resources
 - [HapSlash's JKII Homepage](https://jkhub.org/sites/hapslash/) A modding hub for _Jedi Knight II_, showcasing HapSlash’s custom skins, models, and tutorials
@@ -78,6 +83,8 @@ Adding more sites to this list is free of restrictions, so feel free to make a p
 - [suckless.org](https://suckless.org/) Website dedicated to the Suckless Software project, which focuses on minimalist software tools following a simplicity-first philosophy
 - [MINIX 3](http://www.minix3.org/) Official site for the MINIX 3 lightweight Unix-like OS
 - [EldritchData](https://eldritchdata.neocities.org/) A cybersecurity and survivalist resource with privacy guides, Linux security, and OPSEC techniques.
+- [Basic vi Commands](https://www.cs.colostate.edu/helpdocs/vi.html) Vintage Colorado State University help page explaining the modes and basic commands of the UNIX vi text editor
+- [MIDI Technical Fanatic's Brainwashing Center](http://midi.teragonaudio.com/) Classic MIDI resource offering tutorials, programming information, technical documents, free software, and MIDI files; the page describes itself as a mirror of the old borg.com site
 
 ### Educational and Philosophical Resources
 - [Catholic Apologetics Information](http://catholicapologetics.info/) Comprehensive resource for Catholic teaching and apologetics
@@ -99,6 +106,7 @@ Adding more sites to this list is free of restrictions, so feel free to make a p
 - [Debunking Skeptics](https://www.debunkingskeptics.com/) A platform critiquing skeptical viewpoints and promoting alternative perspectives
 - [Transhuman Cosmic Self-Directed Evolution](https://www.euvolution.com/) A platform exploring transhumanism and related ideologies
 - [Klingon Language Institute](https://www.kli.org/) Long-running organization dedicated to Star Trek's Klingon language, with learning resources, dictionaries, translations, certifications, events, discussion groups, and an active community
+- [Mieliestronk](http://www.mieliestronk.com/) A large vintage Afrikaans encyclopedic and school-resource site published by Media24 Weekly Magazines, still advertising its CD-ROM
 
 ### Travel and Local Businesses
 - [hiking.com.hk](http://www.hiking.com.hk/) Hong Kong Hiking site
@@ -113,6 +121,7 @@ Adding more sites to this list is free of restrictions, so feel free to make a p
 ### Entertainment and Media
 - [Captain Marvel | Marvel.com](https://www.marvel.com/captainmarvel) A Marvel.com section dedicated to the 2019 Captain Marvel film
 - [Astronomy Picture of the Day (APOD)](https://apod.nasa.gov/apod/astropix.html) A NASA-supported website featuring daily astronomical images with expert explanations
+- [Neopets](https://www.neopets.com/) Classic virtual pet site launched in 1999, where players adopt and care for creatures in Neopia; still active and updated, though modernized since its early-2000s heyday
 
 ### Corporate and Commercial Sites
 - [Berkshire Hathaway Official Home Page](https://www.berkshirehathaway.com/) The official, minimalist website of Berkshire Hathaway, offering investor-focused resources
