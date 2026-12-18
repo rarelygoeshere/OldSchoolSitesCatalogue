@@ -16,6 +16,20 @@ Adding more sites to this list is free of restrictions, so feel free to make a p
 - [Frutiger Aero Archive](https://frutigeraeroarchive.org/) A tribute to the mid-2000s "Frutiger Aero" design style with resources like wallpapers and music
 - [My Cool 2005 Discovery](https://my20yearsofyoutubechapter1.neocities.org/) A personal webpage containing a reflection on discovering YouTube in 2005 and its potential impact on internet culture.
 - [That One Dutch Guy's Shit Ass Toybox](https://that1dutchguy1.github.io/thatonedutchguys-shit-ass-toybox/) A chaotic browser toybox of 20+ meme minigames, soundboards, and web apps themed around 2000s and early 2010s internet culture and YouTube Poop, presented with deliberately loud Comic Sans, rainbow gradients, and other retro web excess.
+- [Wild Wild West (Dead)](https://web.archive.org/web/20121117005048/http://wildwildwest.warnerbros.com/cmp/frameset.html) Archived official promotional site for the 1999 Warner Bros. film Wild Wild West, preserved as a frames-based 1990s movie site
+- [The Lost World: Jurassic Park – InGen (Dead)](https://web.archive.org/web/20121118144616/http://www.lost-world.com/Lost_World02/inGENe.html) Archived promotional site for The Lost World: Jurassic Park, presented as the website of the film's fictional genetics company InGen (International Genetics Technologies)
+- [Memepool (Dead)](https://web.archive.org/web/20121119050115/http://memepool.com/) One of the earliest community blogs and linklogs, running from 1998 and known for its deliberately dated 1990s design
+- [Pacific Racing (Dead)](https://web.archive.org/web/20121118061748/http://www.pacificgrandprix.com/) Archived 1995 website of the British Pacific Racing Formula One team, originally optimized for Netscape Navigator 1.1 and offering the latest information about the Pacific Grand Prix
+- [Agroweb (Dead)](https://web.archive.org/web/20121112142428/http://www.agroweb.com/) A 1996 agricultural information and services site that still carried its "Best viewed with Netscape Software!" notice when archived; the original site is gone
+- [WestNet (Dead)](https://web.archive.org/web/20121120111950/http://www.westnet.com/) Archived homepage of a Westchester County, New York Internet provider founded in 1994 that offered dial-up, DSL, leased-line access, web hosting, and user home pages
+- [Excite (Dead)](https://web.archive.org/web/20121116070455/http://www.excite.com/) Archived snapshot of Excite, one of the major web portals and search engines of the 1990s; the current domain is parked
+- [AltaVista (Dead)](https://web.archive.org/web/20121117113417/http://www.altavista.com/) Archived snapshot of the pioneering 1990s search engine that taught many people what "search engine" meant; the domain now redirects to Yahoo! Search
+- [HotBot (Dead)](https://web.archive.org/web/20121116130355/http://www.hotbot.com/) Archived snapshot of one of the best-known search engines of the 1990s; the current HotBot domain is now an unrelated AI chat service
+- [Lycos](https://www.lycos.com/) Long-running web portal and search engine launched in 1994, still online with a modernized mix of search, news, weather, travel, shopping, games, and jobs
+- [WebCrawler](https://www.webcrawler.com/) One of the first web search engines, launched in 1994 and still online today as a metasearch service
+- [IFINDIT (Dead)](https://web.archive.org/web/20141217141206/http://ifindit.com/) Archived 1995-era search guide and web directory whose homepage asks visitors to set their screen resolution to 800x600
+- [ENTERWeb (Dead)](https://web.archive.org/web/20121125095510/http://www.enterweb.org/) Archived "Knowledge Portal for Small Business" and curated directory of entrepreneurship, finance, trade, and management resources, largely unchanged since 1996; the domain now hosts an unrelated casino site
+- [CuisineNet Digest (Dead)](https://web.archive.org/web/20121118142528/http://www.cuisinenet.com/digest/) Archived online culinary digest that covered food and dining since 1997; the original digest is gone and the domain now redirects to modern food articles
 
 ### Personal Websites and Blogs
 - [Ryan's World](http://boglin.iwarp.com/) Ryan Peden/Boglin's personal site that's been online and hosted in the same place since 1998
@@ -47,6 +61,8 @@ Adding more sites to this list is free of restrictions, so feel free to make a p
 - [Restorativland](https://restorativland.org/) A project to restore and archive abandoned web spaces, preserving digital history for accessibility and exploration
 - [Mydora](https://mydora.restorativland.org/) a music archive and streaming project that provides access to songs from the recovered Myspace Music database
 - [Geocities Restorativland](https://geocities.restorativland.org/) A digital archive preserving the creativity of early GeoCities websites
+- [CNN O.J. Simpson Trial Hub](https://edition.cnn.com/US/OJ/) CNN's still-online archive of its O.J. Simpson trial coverage, with backlinks through the key stories, evidence, timeline, and players
+- [CNN's 1996 Year in Review](https://edition.cnn.com/EVENTS/1996/year.in.review/) A frames-based CNN special still preserved on its servers, looking back at 1996's top stories, from the Atlanta Olympics and TWA Flight 800 to the U.S. presidential election
 
 ### Technical and Development Resources
 - [HapSlash's JKII Homepage](https://jkhub.org/sites/hapslash/) A modding hub for _Jedi Knight II_, showcasing HapSlash’s custom skins, models, and tutorials
@@ -82,6 +98,7 @@ Adding more sites to this list is free of restrictions, so feel free to make a p
 - [Macroevolution.net](https://www.macroevolution.net/) A site on evolutionary biology, hybridization, and alternative human origin theories
 - [Debunking Skeptics](https://www.debunkingskeptics.com/) A platform critiquing skeptical viewpoints and promoting alternative perspectives
 - [Transhuman Cosmic Self-Directed Evolution](https://www.euvolution.com/) A platform exploring transhumanism and related ideologies
+- [Klingon Language Institute](https://www.kli.org/) Long-running organization dedicated to Star Trek's Klingon language, with learning resources, dictionaries, translations, certifications, events, discussion groups, and an active community
 
 ### Travel and Local Businesses
 - [hiking.com.hk](http://www.hiking.com.hk/) Hong Kong Hiking site
